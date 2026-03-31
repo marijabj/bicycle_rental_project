@@ -1,0 +1,86 @@
+.dashboard-cards-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;  
+  justify-content: space-evenly;
+  height: 100vh; 
+}
+
+.dashboard-card {
+  width: 420px;    
+  min-height: 140px;           
+  background: rgba(255, 255, 255, 0.65);
+  backdrop-filter: blur(5px);
+  border-radius: 16px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.18);
+  padding: 20px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  justify-content: center;
+  text-align: center;
+}
+
+
+.dashboard-card h5 {
+  font-size: 1.05rem;
+  color: #555;
+  margin-bottom: 8px;
+}
+
+.dashboard-card h2 {
+  font-size: 3rem;         
+  font-weight: 700;
+  color: #009EE7;            
+  margin: 0;
+}
+
+.dashboard-cards-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;  
+  justify-content: space-evenly;
+  height: 100vh; 
+}
+
+.dashboard-card {
+  width: 420px;    
+  min-height: 140px;           
+  background: rgba(255, 255, 255, 0.65);
+  backdrop-filter: blur(5px);
+  border-radius: 16px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.18);
+  padding: 20px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;      
+  justify-content: center;  
+  text-align: center;
+}
+
+.dashboard-card h5 {
+  font-size: 1.05rem;
+  color: #555;
+  margin-bottom: 8px;
+}
+
+.dashboard-card h2 {
+  font-size: 3rem;         
+  font-weight: 700;
+  color: #009EE7;            
+  margin: 0;
+}
+
+.dashboard-card {
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 30px rgba(0, 0, 0, 0.25);
+  background: rgba(255, 255, 255, 0.85);
+}
+

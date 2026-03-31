@@ -1,0 +1,658 @@
+{
+  "admin": {
+    "id": "a001",
+    "username": "marija17",
+    "password": "admin123",
+    "imePrezime": "Marija Bjelanovic",
+    "telefon": "+381641330866",
+    "email": "maja02@gmail.com",
+    "uloga": "ADMIN"
+  },
+  "korisnici": [
+    {
+      "id": "u001",
+      "username": "marija_p",
+      "password": "user123",
+      "imePrezime": "Marija Petrovic",
+      "pol": "Žensko",
+      "telefon": "+381641330877",
+      "email": "marija_p@gmail.com",
+      "uloga": "KORISNIK"
+    },
+    {
+      "id": "u002",
+      "username": "nikolaaj",
+      "password": "user123",
+      "imePrezime": "Nikola Jovanovic",
+      "pol": "Muško",
+      "telefon": "+381641112224",
+      "email": "nikolaaj@gmail.com",
+      "uloga": "KORISNIK"
+    },
+    {
+      "id": "u003",
+      "username": "ana02",
+      "password": "user123",
+      "imePrezime": "Ana Nikolic",
+      "pol": "Žensko",
+      "telefon": "+381641112225",
+      "email": "ana02@gmail.com",
+      "uloga": "KORISNIK"
+    },
+    {
+      "id": "u004",
+      "username": "marko15",
+      "password": "user123",
+      "imePrezime": "Marko Markovic",
+      "pol": "Muško",
+      "telefon": "+381641112226",
+      "email": "marko15@gmail.com",
+      "uloga": "KORISNIK"
+    },
+    {
+      "id": "u005",
+      "username": "jeca123",
+      "password": "user123",
+      "imePrezime": "Jelena Ilic",
+      "pol": "Žensko",
+      "telefon": "+381641112227",
+      "email": "jeca123@gmail.com",
+      "uloga": "KORISNIK"
+    },
+    {
+      "id": "u006",
+      "username": "peraa03",
+      "password": "user123",
+      "imePrezime": "Petar Peric",
+      "pol": "Muško",
+      "telefon": "+381641112228",
+      "email": "peraa03@gmail.com",
+      "uloga": "KORISNIK"
+    },
+    {
+      "id": "u007",
+      "username": "tijanaa02",
+      "password": "user123",
+      "imePrezime": "Tijana Jovanovic",
+      "pol": "Žensko",
+      "telefon": "+381641112229",
+      "email": "tijanaa02@gmail.com",
+      "uloga": "KORISNIK"
+    },
+    {
+      "id": "u008",
+      "username": "igor123",
+      "password": "user123",
+      "imePrezime": "Igor Savic",
+      "pol": "Muško",
+      "telefon": "+381641112230",
+      "email": "igor123@gmail.com",
+      "uloga": "KORISNIK"
+    },
+    {
+      "id": "u009",
+      "username": "djole09",
+      "password": "user123",
+      "imePrezime": "Djordje Petrovic",
+      "pol": "Muško",
+      "telefon": "+381641112231",
+      "email": "djole09@gmail.com",
+      "uloga": "KORISNIK"
+    },
+    {
+      "id": "u010",
+      "username": "tijana_p",
+      "password": "user123",
+      "imePrezime": "Tijana Pavlovic",
+      "pol": "Žensko",
+      "telefon": "+381641112232",
+      "email": "tijana_p@gmail.com",
+      "uloga": "KORISNIK"
+    },
+    {
+      "id": "u011",
+      "username": "mica25",
+      "password": "user123",
+      "imePrezime": "Milica Nikolic",
+      "pol": "Žensko",
+      "telefon": "+381641112233",
+      "email": "mica25@gmail.com",
+      "uloga": "KORISNIK"
+    },
+    {
+      "id": "u012",
+      "username": "jovanaa_b",
+      "password": "user123",
+      "imePrezime": "Jovana Babic",
+      "pol": "Žensko",
+      "telefon": "+381641112234",
+      "email": "jovanaa_b@gmail.com",
+      "uloga": "KORISNIK"
+    },
+    {
+      "imePrezime": "Marija Bjelanovic",
+      "telefon": "+381641330866",
+      "email": "mbjelanovic17@gmail.com",
+      "username": "marijabj",
+      "password": "marija17",
+      "pol": "Žensko",
+      "uloga": "KORISNIK"
+    },
+    {
+      "imePrezime": "PetarPetrovic",
+      "telefon": "+38163333222",
+      "email": "pera@gmail.com",
+      "username": "pera1",
+      "password": "user123",
+      "pol": "Muško",
+      "uloga": "KORISNIK"
+    }
+  ],
+  "bicikli": [
+    {
+      "id": "002",
+      "lokacija": "Studentski trg",
+      "tip": "Gradski",
+      "cena": 150,
+      "status": "Iznajmljen",
+      "latitude": "44.8191971",
+      "longitude": "20.4570290",
+      "qrCode": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJQAAACUCAYAAAB1PADUAAAAAklEQVR4AewaftIAAAT1SURBVO3BQY4kRxIEQdNA/f/Lun30vQSQSK+eIWki+CNVS06qFp1ULTqpWnRSteikatFJ1aKTqkUnVYtOqhadVC06qVp0UrXopGrRSdWik6pFn7wE5DepuQEyqdkE5JvUTEB+k5o3TqoWnVQtOqla9MkyNZuAvAHkCTU3am6ATGpugDyhZhOQTSdVi06qFp1ULfrky4A8oeYJIJOaCcikZgJyA2RSMwGZ1ExAvgnIE2q+6aRq0UnVopOqRZ/UlZobNROQJ9T8m5xULTqpWnRSteiT+j9AnlAzqZmA3ACZ1PyTnVQtOqladFK16JMvU/MnqZmATGomIE8AeULNBOQNNX+Tk6pFJ1WLTqoWfbIMyN8EyKRmAjKpmYBMaiYgk5oJyCYgf7OTqkUnVYtOqhZ98pKavwmQSc0EZFIzAZnUTEA2qblR809yUrXopGrRSdUi/JEXgExqJiCb1NwAuVEzAZnUTEAmNROQN9TcANmk5ptOqhadVC06qVr0yUtqbtRMQJ5Q8yepeUPNBGQCMqm5UTMBmdRMQCYgN2reOKladFK16KRq0SfLgNyomYBMaiYgT6j5JiCTmgnIBGRScwNkUvMEkEnNbzqpWnRSteikatEny9RMQCYgN0AmNROQSc03AZnU3KiZgNwA+U1AbtS8cVK16KRq0UnVok+WAZnUTEBu1ExAJjU3QCY1b6iZgExqJiDfBGRScwPkRs2mk6pFJ1WLTqoW4Y+8AGRSMwF5Q80EZFIzAblRcwPkRs0TQJ5QMwGZ1ExAJjUTkCfUvHFSteikatFJ1aJPXlLzhJongGwCMql5AsgbaiYgE5BJzY2aCciNmm86qVp0UrXopGrRJ8uAPAHkRs0EZAIyqZmATGqeUDMBuVEzAZmATGomIBOQSc0E5EbNBORGzRsnVYtOqhadVC3CH3kByKRmE5A31ExAJjU3QG7UTEAmNU8AmdS8AeRGzaaTqkUnVYtOqhbhj7wAZFJzA2RS8waQSc0TQCY1TwCZ1NwAeUPNBORGzQTkRs0bJ1WLTqoWnVQt+uTLgLwB5Akgk5oJyKTmCSCTmgnIjZoJyI2aGzUTkCfUbDqpWnRSteikatEnfxiQSc2k5gbIpGYC8gaQSc0EZFIzAblRMwGZgExq3lAzAZnUvHFSteikatFJ1aJPvkzNDZAJyBNqvknNBOQGyKTmBsgTQG7U3AD5ppOqRSdVi06qFn3ykpo31LwBZFLzBJAn1ExAJjUTkEnNjZongNwAmdRMQDadVC06qVp0UrUIf+QFIL9JzRNAJjUTkDfUPAHkRs0EZFIzAblR85tOqhadVC06qVr0yTI1m4DcAJnUPKFmAjKp+ZPUfBOQSc0bJ1WLTqoWnVQt+uTLgDyhZpOaJ9RMQN5QM6mZgExA3lAzAblRs+mkatFJ1aKTqkWf/McAuVEzqbkBMqnZpGYCMqmZgExqJiATkEnNGydVi06qFp1ULfrkP0bNBGQC8gaQGzWTmgnIBGRSMwGZ1DyhZtNJ1aKTqkUnVYs++TI136TmCSBPqJmA3Kh5AsikZgJyo+ZvclK16KRq0UnVok+WAflNQCY1E5BJzSY1E5BJzY2aCcik5gbIpGYCMqn5ppOqRSdVi06qFuGPVC05qVp0UrXopGrRSdWik6pFJ1WLTqoWnVQtOqladFK16KRq0UnVopOqRSdVi06qFv0PewFRSDr3ZKYAAAAASUVORK5CYII="
+    },
+    {
+      "id": "003",
+      "lokacija": "Takovska 51",
+      "tip": "Planinski",
+      "cena": 170,
+      "status": "Popravka",
+      "latitude": "44.81296",
+      "longitude": "20.47156",
+      "qrCode": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJQAAACUCAYAAAB1PADUAAAAAklEQVR4AewaftIAAAT8SURBVO3BQY4cSRIEQdNA/f/Lun30UwCJ9OolOSaCP1K15KRq0UnVopOqRSdVi06qFp1ULTqpWnRSteikatFJ1aKTqkUnVYtOqhadVC06qVr0yUtAfpOaGyBvqLkB8k1qJiC/Sc0bJ1WLTqoWnVQt+mSZmk1AnlBzA+QNNTdAJjU3QJ5QswnIppOqRSdVi06qFn3yZUCeUPMEkBs1k5ongExqJiCTmgnINwF5Qs03nVQtOqladFK16JN/jJoJyI2aGzU3aiYgT6j5l5xULTqpWnRSteiTfwyQSc0E5AbIE2omNROQGyCTmr/ZSdWik6pFJ1WLPvkyNb9JzQRkUrMJyBNqJiBvqPmTnFQtOqladFK16JNlQP4mQCY1E5BJzQRkUjMB2QTkT3ZSteikatFJ1aJPXlLzJwEyqblRMwGZ1ExANqm5UfM3OaladFK16KRqEf7IC0AmNROQTWo2AZnUTEAmNROQN9TcANmk5ptOqhadVC06qVr0yUtqJiA3aiYgN2qeAHKj5gk1b6iZgExAJjU3aiYgk5oJyATkRs0bJ1WLTqoWnVQt+uSXAZnU3ACZ1GxS8wSQSc0EZAIyqbkBMql5Asik5jedVC06qVp0UrXok2VqJiBPAJnU3ACZ1ExA3gAyqblRMwG5AfKbgNyoeeOkatFJ1aKTqkWfvARkUjOpeQPIjZongExqbtRMQCY1E5BvAjKpuQFyo2bTSdWik6pFJ1WLPlkGZFIzAZnU3Kj5JiBPqLlRMwGZgNyomYBMaiYgk5ongExq3jipWnRSteikahH+yAtAbtS8AWSTmhsg36RmAnKj5gkgN2q+6aRq0UnVopOqRfgjLwB5Qs0bQDapmYBMaiYgN2omIDdqboBMaiYgN2omIDdq3jipWnRSteikatEnL6mZgGwCMqmZgDyhZgIyqZmA3KiZgExqngAyqblRcwPkRs2mk6pFJ1WLTqoWffISkEnNBOQGyKRmUnOjZgKySc0NkEnNDZAngExqJiA3aiYgE5BJzRsnVYtOqhadVC365MvUvAFkUnOjZgKyCcikZgJyo2YCcqPmRs0E5Ak1m06qFp1ULTqpWvTJlwF5AsikZgJyo2ZSMwGZ1NwAmdRMQCY1E5AbNROQCcik5g01E5BJzRsnVYtOqhadVC365MvU3AC5AXKjZgKySc0E5AbIpOYGyBNAbtTcAPmmk6pFJ1WLTqoWffKSmjfUvAHkRs0TQG7UTEAmNROQSc2NmieA3ACZ1ExANp1ULTqpWnRStQh/5AUgv0nNE0AmNROQN9Q8AeRGzQRkUjMBuVHzm06qFp1ULTqpWvTJMjWbgNwAmdTcAJnUTEAmNf9Par4JyKTmjZOqRSdVi06qFn3yZUCeUPObgExqJiBvqJnUTEAmIG+omYDcqNl0UrXopGrRSdWiT/5j1ExAbtTcAJnUbFIzAZnUTEAmNROQCcik5o2TqkUnVYtOqhZ98o9TMwG5ATKpmYDcALlRM6mZgExAJjUTkEnNE2o2nVQtOqladFK16JMvU/NNaiYgk5pJzQ2QCcgTap4AMqmZgNyo+ZOcVC06qVp0UrXok2VAfhOQJ4BMaiY1E5AbNROQSc2NmgnIpOYGyKRmAjKp+aaTqkUnVYtOqhbhj1QtOaladFK16KRq0UnVopOqRSdVi06qFp1ULTqpWnRSteikatFJ1aKTqkUnVYtOqhb9D8I9XD11xuAqAAAAAElFTkSuQmCC"
+    },
+    {
+      "id": "004",
+      "lokacija": "Milesevska 18",
+      "tip": "Gradski",
+      "cena": 140,
+      "status": "Popravka",
+      "latitude": "44.8005603",
+      "longitude": "20.4779019",
+      "qrCode": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJQAAACUCAYAAAB1PADUAAAAAklEQVR4AewaftIAAAUCSURBVO3BQY4bSRAEwfAC//9l3znmqYBGJ2clIczwR6qWnFQtOqladFK16KRq0UnVopOqRSdVi06qFp1ULTqpWnRSteikatFJ1aKTqkUnVYs+eQnIb1JzA2RSswnIN6mZgPwmNW+cVC06qVp0UrXok2VqNgF5A8ikZgIyqblRcwNkUnMD5Ak1m4BsOqladFK16KRq0SdfBuQJNU8AeQLIE0AmNROQSc0E5JuAPKHmm06qFp1ULTqpWvRJXam5UTMBeULNv+SkatFJ1aKTqkWf/OPUTEBugDyhZlIzAbkBMqn5m51ULTqpWnRSteiTL1PzJ1MzAXkCyBNqJiBvqPmTnFQtOqladFK16JNlQP5PaiYgk5oJyKRmAjKpmYBMaiYgm4D8yU6qFp1ULTqpWvTJS2r+ZGqeADKpmYBsUnOj5m9yUrXopGrRSdUi/JEXgExqJiCb1LwB5EbNBGRSMwF5Q80NkE1qvumkatFJ1aKTqkWfvKTmDTUTkEnNBGRSMwHZpOYNNROQCcik5kbNBGRSMwGZgNyoeeOkatFJ1aKTqkWfLAOyCcikZgJyo2YCMql5AsikZgIyAZnU3ACZ1DwBZFLzm06qFp1ULTqpWvTJl6m5AXKj5kbNBORGzRNAJjU3aiYgN0B+E5AbNW+cVC06qVp0UrXok5eAfBOQSc0E5Akgk5obNROQSc0E5JuATGpugNyo2XRSteikatFJ1aJPlqmZgExqnlBzo2YCcqNmAvKEmhs1E5AJyI2aCcikZgIyqXkCyKTmjZOqRSdVi06qFuGPvADkRs0E5A01N0CeUDMB+SY1E5BJzRtAbtR800nVopOqRSdViz5ZpmYCMqmZgExqboBMap5QMwG5UTMBuVEzAZmATGomIJOaGyA3aiYgN2reOKladFK16KRq0SdfpuYJIE8AuVFzo+YGyI2aCcik5pvU3AC5UbPppGrRSdWik6pF+CMvALlRcwPkRs0NkEnNBORGzRtAJjU3QN5QMwG5UTMBuVHzxknVopOqRSdViz5ZpmYCcqPmBsik5gbIpGYCMgGZ1NwAmdRMQG7UTEBu1NyomYA8oWbTSdWik6pFJ1WLPvllaiYgk5pJzRNqNgGZ1ExAJjUTkBs1E5AJyKTmDTUTkEnNGydVi06qFp1ULfrky9RMQCY1N0AmNZOaGyBvqJmA3ACZ1NwAeQLIjZobIN90UrXopGrRSdWiT15S84SaJ9TcAJnU3KiZgExAbtRMQCY1E5BJzY2aJ4DcAJnUTEA2nVQtOqladFK1CH/kBSC/Sc0NkBs1N0CeUPMEkBs1E5BJzQTkRs1vOqladFK16KRq0SfL1GwCcgPkRs0E5Ak1/yc13wRkUvPGSdWik6pFJ1WLPvkyIE+oeUPNE2pugLyhZlIzAZmAvKFmAnKjZtNJ1aKTqkUnVYs++ccBuQFyo+YGyKRmk5oJyKRmAjKpmYBMQCY1b5xULTqpWnRSteiTfwyQSc0NkEnNDZAbIDdqJjUTkAnIpGYCMql5Qs2mk6pFJ1WLTqoWffJlar5JzRNAJjUTkEnNE2qeADKpmYDcqPmTnFQtOqladFK16JNlQH4TkEnNjZoJyKRmAnKjZgIyqblRMwGZ1NwAmdRMQCY133RSteikatFJ1SL8kaolJ1WLTqoWnVQtOqladFK16KRq0UnVopOqRSdVi06qFp1ULTqpWnRSteikatFJ1aL/AFuXaygzU3esAAAAAElFTkSuQmCC"
+    },
+    {
+      "id": "005",
+      "lokacija": "Njegoseva 8",
+      "tip": "Elektricni",
+      "cena": 180,
+      "status": "Iznajmljen",
+      "latitude": "44.8468790",
+      "longitude": "20.4105611",
+      "qrCode": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJQAAACUCAYAAAB1PADUAAAAAklEQVR4AewaftIAAAUESURBVO3BQY4bSRAEwfAC//9l3znmqYBGJ2clIczwR6qWnFQtOqladFK16KRq0UnVopOqRSdVi06qFp1ULTqpWnRSteikatFJ1aKTqkUnVYs+eQnIb1JzA+QNNTdAvknNBOQ3qXnjpGrRSdWik6pFnyxTswnIE2qeAPKEmhsgk5obIE+o2QRk00nVopOqRSdViz75MiBPqHkCyKTmBsik5gbIpGYCMqmZgHwTkCfUfNNJ1aKTqkUnVYs++ccAuVHzhJobNROQJ9T8S06qFp1ULTqpWvTJP0bNBOQJIE+omdRMQG6ATGr+ZidVi06qFp1ULfrky9T8JiC/CcgTaiYgb6j5k5xULTqpWnRSteiTZUD+T2omIDdAJjUTkEnNBGRSMwHZBORPdlK16KRq0UnVok9eUvMnUzMBuQEyqZmAbFJzo+ZvclK16KRq0UnVIvyRF4BMaiYgm9TcAHlDzQRkUjMBeUPNDZBNar7ppGrRSdWik6pFn7ykZgIyqXkCyKRmAjKp+SY1b6iZgExAJjU3aiYgk5oJyATkRs0bJ1WLTqoWnVQt+uTLgExqJiA3QJ5QMwHZBGRSMwGZgExqboBMap4AMqn5TSdVi06qFp1ULfrky9TcqJmATGomIBOQJ9RMQG6ATGpu1ExAboD8JiA3at44qVp0UrXopGrRJ8vU3ACZ1ExqJiBPqJmAvKFmAjKpmYB8E5BJzQ2QGzWbTqoWnVQtOqlahD/yApAbNU8AmdRMQCY1TwCZ1ExAbtQ8AeQJNROQSc0EZFIzAXlCzRsnVYtOqhadVC3CH/kiIJvUTECeUHMD5JvUTEAmNW8AuVHzTSdVi06qFp1ULfrkl6m5ATKpmYBMam6ATECeUDMBuVEzAZmATGreAHKjZgJyo+aNk6pFJ1WLTqoWfbIMyBNAboBMaiYgm9RMQG7UTEAmNU8AmdTcqLkBcqNm00nVopOqRSdVi/BHXgDyhpoJyKTmCSCTmgnIpOYNIJOaGyBvqJmA3KiZgNyoeeOkatFJ1aKTqkWfLFPzBJBJzQTkRs2kZgIyqXkDyKRmAnKjZgJyo+ZGzQTkCTWbTqoWnVQtOqla9MmXAZnU3ACZ1ExAJiCTmhsgN2omIJOaCcikZgJyo2YCMgGZ1LyhZgIyqXnjpGrRSdWik6pFn3yZmgnIpOYGyKTmBsgmNROQGyCTmhsgTwC5UXMD5JtOqhadVC06qVr0yUtqnlDzhJobIDdqJiCTmgnIjZoJyKRmAjKpuVHzBJAbIJOaCcimk6pFJ1WLTqoW4Y+8AOQ3qbkBcqPmBsgTap4AcqNmAjKpmYDcqPlNJ1WLTqoWnVQt+mSZmk1AboDcqLkBcqPm/6Tmm4BMat44qVp0UrXopGrRJ18G5Ak1b6iZgExqbtRMQN5QM6mZgExA3lAzAblRs+mkatFJ1aKTqkWf/OPUPAFkUnMDZFKzSc0EZFIzAZnUTEAmIJOaN06qFp1ULTqpWvTJPwbIpGYCcqNmAvIEkBs1k5oJyARkUjMBmdQ8oWbTSdWik6pFJ1WLPvkyNd+kZgJyo2YCMgF5Q80TQCY1E5AbNX+Sk6pFJ1WLTqoWfbIMyG8CcgPkCTU3QCY1E5BJzY2aCcik5gbIpGYCMqn5ppOqRSdVi06qFuGPVC05qVp0UrXopGrRSdWik6pFJ1WLTqoWnVQtOqladFK16KRq0UnVopOqRSdVi06qFv0Hsm9aS03gwjwAAAAASUVORK5CYII="
+    },
+    {
+      "id": "006",
+      "lokacija": "Beogradska 30",
+      "tip": "Gradski",
+      "cena": 140,
+      "status": "Dostupan",
+      "latitude": "44.7669393",
+      "longitude": "20.6078628",
+      "qrCode": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJQAAACUCAYAAAB1PADUAAAAAklEQVR4AewaftIAAAT2SURBVO3BQY4bSRAEwfAC//9l3znmqYBGJ0daIczwR6qWnFQtOqladFK16KRq0UnVopOqRSdVi06qFp1ULTqpWnRSteikatFJ1aKTqkUnVYs+eQnIb1LzBJAbNU8A+SY1E5DfpOaNk6pFJ1WLTqoWfbJMzSYgb6jZpOYGyKTmBsgTajYB2XRSteikatFJ1aJPvgzIE2qeAHKjZgJyo2YCMqmZgExqJiDfBOQJNd90UrXopGrRSdWiT/4xaiYgk5oJyI2aGzUTkCfU/EtOqhadVC06qVr0yT9OzY2aCcgTaiY1E5AbIJOa/7OTqkUnVYtOqhZ98mVqfhOQSc0NkDeAPKFmAvKGmr/JSdWik6pFJ1WLPlkG5E9SMwGZ1NyomYBMaiYgk5oJyCYgf7OTqkUnVYtOqhZ98pKa/zM1E5BJzQRkk5obNf8nJ1WLTqoWnVQtwh95AcikZgKySc0bQCY1N0AmNROQN9TcANmk5ptOqhadVC06qVr0yUtqbtRsAnKjZpOaN9RMQCYgk5obNROQSc0EZAJyo+aNk6pFJ1WLTqoWfbIMyKRmAjKpuQHyBpBJzQRkUnMDZFIzAZmATGpugExqngAyqflNJ1WLTqoWnVQt+uQlIDdAJjVPqJmAPKFmAjKpuQEyqblRMwG5AfKbgNyoeeOkatFJ1aKTqkWfvKTmCSA3aiYgN2omIDdqJiCTmknNBGRSMwH5JiCTmhsgN2o2nVQtOqladFK1CH/kDwJyo+YJIJOaCcgbap4A8oSaCcikZgIyqZmAPKHmjZOqRSdVi06qFuGPvABkUjMBuVEzAflNaiYg36RmAjKpeQPIjZpvOqladFK16KRqEf7IIiA3ar4JyI2aGyCTmgnIjZoJyI2aCciNmgnIjZoJyI2aN06qFp1ULTqpWvTJS0Bu1NwAmdRMQJ5QMwF5Qs0E5EbNBGRS84aaGzU3QG7UbDqpWnRSteikahH+yAtAbtRMQG7UPAHkRs03AZnU3AB5Q80E5EbNBORGzRsnVYtOqhadVC36ZJmaGzUTkAnIE2pugNyoeQLIpGYCcqNmAnKj5kbNBOQJNZtOqhadVC06qVr0yR+mZgIyqZmA3AC5UTMBmdRMQCY1E5BJzQTkRs0EZAIyqXlDzQRkUvPGSdWik6pFJ1WLPvnLAZnUvAFkUnOjZgJyA2RScwPkCSA3am6AfNNJ1aKTqkUnVYs+eUnNJjVPAJnUPAHkCTUTkEnNBGRSc6PmCSA3QCY1E5BNJ1WLTqoWnVQtwh95AchvUnMD5EbNBOQNNU8AuVEzAZnUTEBu1Pymk6pFJ1WLTqoWfbJMzSYgN0CeADKpmYBMav4kNd8EZFLzxknVopOqRSdViz75MiBPqPlNQCY1E5A31ExqJiATkDfUTEBu1Gw6qVp0UrXopGrRJ/8YNU8AuVFzA2RSs0nNBGRSMwGZ1ExAJiCTmjdOqhadVC06qVr0yT8GyKRmAnIDZFIzAbkBcqNmUjMBmYBMaiYgk5on1Gw6qVp0UrXopGrRJ1+m5pvUTEAmIE+oeUPNE0AmNROQGzV/k5OqRSdVi06qFn2yDMhvAjKpmYC8AeRGzQRkUnOjZgIyqbkBMqmZgExqvumkatFJ1aKTqkX4I1VLTqoWnVQtOqladFK16KRq0UnVopOqRSdVi06qFp1ULTqpWnRSteikatFJ1aKTqkX/AXVuXiwMlm3xAAAAAElFTkSuQmCC"
+    },
+    {
+      "id": "007",
+      "lokacija": "Bulevar kralja Aleksandra 60",
+      "tip": "Gradski",
+      "cena": 120,
+      "status": "Dostupan",
+      "latitude": "44.80420",
+      "longitude": "20.47830",
+      "qrCode": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJQAAACUCAYAAAB1PADUAAAAAklEQVR4AewaftIAAATVSURBVO3BQY4cSRIEQdNA/f/Lujz6KYBEenWTsyaCf6RqyUnVopOqRSdVi06qFp1ULTqpWnRSteikatFJ1aKTqkUnVYtOqhadVC06qVp0UrXok5eA/CQ1E5BJzQTkm9TcAJnUPAHkJ6l546Rq0UnVopOqRZ8sU7MJyCY1N0DeADKpmYBMap5QswnIppOqRSdVi06qFn3yZUCeULNJzQRkUvOEmhs1E5BJzQRkUvMEkCfUfNNJ1aKTqkUnVYs++cepmYBMap5QMwGZgLwB5L/spGrRSdWik6pFn/zjgNwAmdRMQG7UTEAmNROQJ9T8l5xULTqpWnRSteiTL1PzTWq+Ccik5kbNBGRSMwGZ1Dyh5m9yUrXopGrRSdWiT5YB+UlAJjUTkEnNjZoJyA2QSc03AfmbnVQtOqladFK16JOX1PwmNROQGyCTmp8E5Ak1/5KTqkUnVYtOqhZ98hKQSc0NkJ+kZgJyA+QJNROQGzU3QCY1N0AmNROQJ9S8cVK16KRq0UnVok9eUjMBmdRMaiYgk5obIJOaCcgE5Ak1E5AJyKTmRs0EZFLzTWp+0knVopOqRSdViz75MiCTmhsgN2omIDdqJiDfpGYCMqmZgDwB5AbIjZpvOqladFK16KRq0ScvAXkCyKRmAjKpuVEzAblRMwGZ1DwBZJOaCcgban7SSdWik6pFJ1WLPlmmZgIyqZmATGomIE+omYBMaiY1E5A31ExAJiCTmgnIjZobIDdAbtS8cVK16KRq0UnVok9eUnOjZgIyqZmATGpugExAJjVPqLkBMql5Qs0mIE+omYBsOqladFK16KRq0Se/DMgNkEnNpGYCsgnIE0BugNyomYDcqLkBMqn5ppOqRSdVi06qFn3yEpAbNTdqJiCTmhsgTwCZ1ExAbtTcqJmAPAFkUnMD5A01m06qFp1ULTqpWoR/5BcBeULNJiCTmhsgk5o3gNyomYBMap4AMqnZdFK16KRq0UnVok9eAvJNap4AMqmZgExqNgGZ1ExAbtQ8AeRGzaTmm06qFp1ULTqpWvTJl6mZgNyomYDcqLkBcgPkDSCTmgnIjZoJyBNqboA8oeaNk6pFJ1WLTqoWffJlQG7U3KiZgExAJjVPALlRMwHZBGRSMwGZ1PzNTqoWnVQtOqla9MmXqbkB8oaaJ4BMaiYgT6iZgExqJiA3QG6APKFmAjKp2XRSteikatFJ1aJPXlLzhpo3gExqfpOaCcikZgIyqXkCyKTmN51ULTqpWnRSteiTl4D8JDU3QJ4AsgnIpGYC8gSQSc0NkBs133RSteikatFJ1aJPlqnZBOQJNTdAJjUTkCeAfJOaN9RMQCY1m06qFp1ULTqpWvTJlwF5Qs0bQH6Smk1AfhKQSc0bJ1WLTqoWnVQt+uT/HJAbIDdAJjVPqHkCyKTmBsikZgKy6aRq0UnVopOqRZ/849RMQG7UTEAmNROQGzUTkDeATGomNROQGzUTkG86qVp0UrXopGrRJ1+m5jepuVFzo+YJNT9JzQ2QSc0EZNNJ1aKTqkUnVYs+WQbkJwF5AsiNmgnIjZo3gDwB5EbNpOZGzaaTqkUnVYtOqhbhH6laclK16KRq0UnVopOqRSdVi06qFp1ULTqpWnRSteikatFJ1aKTqkUnVYtOqhadVC36H3MfI2q+AzP7AAAAAElFTkSuQmCC"
+    },
+    {
+      "id": "008",
+      "lokacija": "Ilije Garasanina 15",
+      "tip": "Gradski",
+      "cena": 120,
+      "status": "Nedostupan",
+      "latitude": "44.8105078",
+      "longitude": "20.4730517",
+      "qrCode": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJQAAACUCAYAAAB1PADUAAAAAklEQVR4AewaftIAAATuSURBVO3BQY4bSRAEwfAC//9l3znmqYBGJ2clIczwR6qWnFQtOqladFK16KRq0UnVopOqRSdVi06qFp1ULTqpWnRSteikatFJ1aKTqkUnVYs+eQnIb1JzA+RGzQRkUnMD5JvUTEB+k5o3TqoWnVQtOqla9MkyNZuAbALyhpobIJOaGyBPqNkEZNNJ1aKTqkUnVYs++TIgT6h5AsiNmgnIpOYGyKRmAjKpmYB8E5An1HzTSdWik6pFJ1WLPvnHqNmk5kbNBOQJNf+Sk6pFJ1WLTqoWffKPATKpuQHyhppJzQTkBsik5m92UrXopGrRSdWiT75Mzf8JyKRmAvIGkCfUTEDeUPMnOaladFK16KRq0SfLgPyf1ExAnlAzAZnUTEAmNROQTUD+ZCdVi06qFp1ULfrkJTV/MjU3aiYgk5oJyCY1N2r+JidVi06qFp1ULcIfeQHIpGYCsknNbwIyqZmAvKHmBsgmNd90UrXopGrRSdWiT15S84SaCciNmgnIE2omIDdqJjVvqJmATEAmNTdqJiCTmgnIBORGzRsnVYtOqhadVC3CH3kByBtqboBMam6A3Kh5A8ikZgJyo+YGyKTmBsiNmt90UrXopGrRSdWiT15SMwF5AsikZlJzA+QJIJOaGyCTmhs1E5AbIL8JyI2aN06qFp1ULTqpWvTJS0AmNROQSc0E5AbIpOZGzRNAJjWTmgnIpGYC8k1AJjU3QG7UbDqpWnRSteikahH+yF8EyBNqJiCTmgnIjZongDyhZgIyqZmATGomIE+oeeOkatFJ1aKTqkX4I18EZFLzBJBJzQTkb6JmAvKEmhsgN2q+6aRq0UnVopOqRfgjLwC5UbMJyKRmAjKpuQFyo2YCcqNmAnKjZgIyqbkBcqNmAnKj5o2TqkUnVYtOqhZ98pKabwIyqblRcwNkUnMD5EbNBGRS801qboDcqNl0UrXopGrRSdUi/JEXgNyouQFyo+YNIE+oeQLIpOYGyBtqJiA3aiYgN2reOKladFK16KRq0SfL1NwAmdTcAHlCzaTmBsgTQCY1E5AbNROQGzU3aiYgT6jZdFK16KRq0UnVok++DMikZgJyo+YGyDcBmdRMQCY1E5AbNROQCcik5g01E5BJzRsnVYtOqhadVC365A+jZgIyqZnU3ACZ1ExqbtRMQG6ATGpugDwB5EbNDZBvOqladFK16KRq0ScvqblRc6PmRs0NkEnNDZA31ExAJjUTkEnNjZongNwAmdRMQDadVC06qVp0UrUIf+QFIL9JzRtANql5AsiNmgnIpGYCcqPmN51ULTqpWnRSteiTZWo2AbkB8oSaGyCTmv+Tmm8CMql546Rq0UnVopOqRZ98GZAn1GxS84SaCcgbaiY1E5AJyBtqJiA3ajadVC06qVp0UrXok3+MmgnIE2omNTdAJjWb1ExAJjUTkEnNBGQCMql546Rq0UnVopOqRZ/8Y4DcqJmA3AB5AsiNmknNBGQCMqmZgExqnlCz6aRq0UnVopOqRZ98mZpvUjMBmdRMQCY1E5A31DwBZFIzAblR8yc5qVp0UrXopGrRJ8uA/CYgk5pNaiYgk5oJyKTmRs0EZFJzA2RSMwGZ1HzTSdWik6pFJ1WL8EeqlpxULTqpWnRSteikatFJ1aKTqkUnVYtOqhadVC06qVp0UrXopGrRSdWik6pFJ1WL/gPUKGgKo/RHVwAAAABJRU5ErkJggg=="
+    },
+    {
+      "id": "009",
+      "lokacija": "Pasterova 16",
+      "tip": "Elektricni",
+      "cena": 180,
+      "status": "Iznajmljen",
+      "latitude": "44.7984454",
+      "longitude": "20.4638555",
+      "qrCode": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJQAAACUCAYAAAB1PADUAAAAAklEQVR4AewaftIAAAUDSURBVO3BQW4kSRIEQdNA/f/Lujz6KYBEenE5DRPBH6laclK16KRq0UnVopOqRSdVi06qFp1ULTqpWnRSteikatFJ1aKTqkUnVYtOqhadVC365CUgv0nNDZBJzQRkUvMEkG9SMwH5TWreOKladFK16KRq0SfL1GwC8oSaJ4BMam7U3ACZ1NwAeULNJiCbTqoWnVQtOqla9MmXAXlCzRNAJjUTkDeATGomIJOaCcg3AXlCzTedVC06qVp0UrXok3+cmhsgN2pu1ExAnlDzLzmpWnRSteikatEn/zggk5pJzQTkCTWTmgnIDZBJzX/ZSdWik6pFJ1WLPvkyNb8JyKRmArIJyBNqJiBvqPlLTqoWnVQtOqla9MkyIP9PaiYgk5oJyKRmAjKpmYBMaiYgm4D8ZSdVi06qFp1ULfrkJTV/mZoJyKRmAjKpmYBsUnOj5r/kpGrRSdWik6pF+CMvAJnUTEA2qbkBcqPmCSCTmgnIG2pugGxS800nVYtOqhadVC3CH1kEZFIzAXlCzQTkCTUTkBs1TwC5UTMBuVEzAZnUTEAmNROQJ9S8cVK16KRq0UnVIvyRF4A8oWYCMqmZgDyh5gkgk5obIJOaCciNmhsgk5obIDdqftNJ1aKTqkUnVYs+eUnNBOQGyKTmRs0EZFIzAZnUTECeADKpuVEzAbkB8puA3Kh546Rq0UnVopOqRZ/8MUCeAHID5EbNjZoJyKRmAvJNQCY1N0Bu1Gw6qVp0UrXopGrRJ79MzQRkUvMEkEnNE0CeUHOjZgIyAblRMwGZ1ExAJjVPAJnUvHFSteikatFJ1SL8kReA3Kh5A8ik5gbIjZoJyG9SMwF5Qs0NkBs133RSteikatFJ1SL8kUVAJjU3QG7UTEAmNU8AeULNBORGzQTkRs0bQG7UTEBu1LxxUrXopGrRSdUi/JEXgDyh5gkgN2pugExqJiCTmgnIjZoJyKTmCSCTmjeA3KjZdFK16KRq0UnVIvyRF4C8oWYCMqm5AXKjZgJyo+YJIJOaGyBvqJmA3KiZgNyoeeOkatFJ1aKTqkWfLFMzAZnUTEAmNROQSc2kZgIyAblR8wSQSc0E5EbNBORGzY2aCcgTajadVC06qVp0UrXokz9OzQTkRs0EZFIzAZnUTEAmNROQSc0E5EbNBGQCMql5Q80EZFLzxknVopOqRSdViz7544BMam6APKHmRs0E5AbIpOYGyBNAbtTcAPmmk6pFJ1WLTqoWffKSmhs1N2pu1NwAuVHzBJAbNROQSc0EZFJzo+YJIDdAJjUTkE0nVYtOqhadVC3CH3kByG9S8waQTWqeAHKjZgIyqZmA3Kj5TSdVi06qFp1ULfpkmZpNQG6AvKFmAjKp+X9S801AJjVvnFQtOqladFK16JMvA/KEmt8EZFIzAXlDzaRmAjIBeUPNBORGzaaTqkUnVYtOqhZ98o9R8wSQGzU3QCY1m9RMQCY1E5BJzQRkAjKpeeOkatFJ1aKTqkWf/GOAfBOQGyA3aiY1E5AJyKRmAjKpeULNppOqRSdVi06qFn3yZWq+Sc0bQCYgk5on1DwBZFIzAblR85ecVC06qVp0UrUIf+QFIL9JzQTkCTU3QJ5QMwGZ1DwBZFJzA2RSMwGZ1HzTSdWik6pFJ1WL8EeqlpxULTqpWnRSteikatFJ1aKTqkUnVYtOqhadVC06qVp0UrXopGrRSdWik6pFJ1WL/ge/YW0gtZKf9gAAAABJRU5ErkJggg=="
+    },
+    {
+      "id": "037",
+      "lokacija": "Takovska 51",
+      "tip": "Elektricni",
+      "cena": 150,
+      "status": "Dostupan",
+      "latitude": "44.81296",
+      "longitude": "20.47156",
+      "qrCode": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJQAAACUCAYAAAB1PADUAAAAAklEQVR4AewaftIAAATjSURBVO3BQW4kwREEwfDC/P/Lrj3mqYBG51CkFGb4T6qWnFQtOqladFK16KRq0UnVopOqRSdVi06qFp1ULTqpWnRSteikatFJ1aKTqkUnVYs+eQnIT1IzAZnUfBOQb1IzAflJat44qVp0UrXopGrRJ8vUbALyBJAbNU8AuVFzA2RS84aaTUA2nVQtOqladFK16JMvA/KEmifU3AC5AfJNam6ATGqeAPKEmm86qVp0UrXopGrRJ38ckBs1N2o2AXlCzf+Sk6pFJ1WLTqoWffLHqZmATEAmNROQGzVvqJmA/C87qVp0UrXopGrRJ1+m5r9JzQTkRs0EZFKzCcik5gk1v8lJ1aKTqkUnVYs+WQbkJwGZ1ExAJjUTkDeATGomIJOaCcgTQH6zk6pFJ1WLTqoWffKSmt8EyBtA3gAyqXlDzV9yUrXopGrRSdWiT14CMqmZgNyomYA8oeYGyI2aCcgNkEnNBOQJNTdAJjU3QCY1E5AbNW+cVC06qVp0UrXok2VAngAyqXkCyKRmUvOEmieAPAHkRs0TQCY1E5CfdFK16KRq0UnVIvwnXwRkk5o3gExqboBMajYBmdTcAJnUTECeULPppGrRSdWik6pF+E9eADKp+SYgT6iZgExqJiBvqLkB8oSav+SkatFJ1aKTqkWfvKTmm4DcqLkBMqmZgExqboBMaiYgN2omIE8AmdTcALlRs+mkatFJ1aKTqkWfvATkRs0E5EbNpOYGyKTmBsgNkEnNG2omIJOaCcgE5A01N0AmNW+cVC06qVp0UrXok2VqJiA3am6ATGomNU+omYBMaiYgk5pNQJ5QMwGZ1ExAftJJ1aKTqkUnVYs+eUnNBOQNIJOaCcik5g01E5BJzQTkRs0E5EbNDZAngExqJiDfdFK16KRq0UnVok+WqbkB8gSQJ4BMam6ATGpu1LyhZgIyqZnUTEBu1Nyo+aaTqkUnVYtOqhZ9sgzIjZon1ExAJiCTmhsgN0AmNROQSc1PUvObnVQtOqladFK16JOXgExqJiATkBs1E5AbNTdAbtRsAvIGkEnNE0AmNROQSc2mk6pFJ1WLTqoWffKSmjfUTEAmNROQGyCTmm8CcqPmCTUTkDeA3ACZ1LxxUrXopGrRSdUi/CeLgExqboA8oWYCMqm5ATKpmYBMap4A8puo+UknVYtOqhadVC3Cf/KHAXlCzQTkCTUTkEnNBGRSMwGZ1DwBZFIzAZnUTEAmNW+cVC06qVp0UrXok5eA/CQ1N2pugDyh5kbNBOQGyBNAJjU3QG6ATGo2nVQtOqladFK16JNlajYBeQPIpGYCMqm5AXKjZgIyqZmA3Kh5Qs0NkG86qVp0UrXopGrRJ18G5Ak1T6h5AsgTQJ4AMql5AsgmID/ppGrRSdWik6pFn/xxQCY1k5oJyKRmArIJyKRmUvMGkAnIjZoJyKTmjZOqRSdVi06qFn3yf0bNjZoJyKTmBsikZgIyqXlDzQRkUvOTTqoWnVQtOqla9MmXqfkmNROQN9RMaiYgN2pu1ExAJjUTkEnNjZobIJOaTSdVi06qFp1ULfpkGZCfBGRSMwF5A8ik5gkgk5on1ExAJjW/yUnVopOqRSdVi/CfVC05qVp0UrXopGrRSdWik6pFJ1WLTqoWnVQtOqladFK16KRq0UnVopOqRSdVi06qFv0HnXk7UtDVLKoAAAAASUVORK5CYII="
+    },
+    {
+      "id": "111",
+      "lokacija": "Avala",
+      "tip": "Planinski",
+      "cena": 150,
+      "status": "Dostupan",
+      "latitude": "44.695972",
+      "longitude": "20.51444",
+      "qrCode": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJQAAACUCAYAAAB1PADUAAAAAklEQVR4AewaftIAAAT2SURBVO3BQY4jRxAEwfAC//9l1xzzVECjk6PVKszwR6qWnFQtOqladFK16KRq0UnVopOqRSdVi06qFp1ULTqpWnRSteikatFJ1aKTqkUnVYs+eQnIb1LzBJAn1NwA+SY1E5DfpOaNk6pFJ1WLTqoWfbJMzSYgTwC5UfOGmhsgk5obIE+o2QRk00nVopOqRSdViz75MiBPqHkCyI2aCcik5gbIpGYCMqmZgHwTkCfUfNNJ1aKTqkUnVYs++cuo2aTmRs0E5Ak1f5OTqkUnVYtOqhZ98j+jZgLyhppJzQTkBsik5r/spGrRSdWik6pFn3yZmt8E5Ak1E5AngDyhZgLyhpo/yUnVopOqRSdViz5ZBuTfpGYCMqmZgExqJiCTmgnIpGYCsgnIn+ykatFJ1aKTqkWfvKTmTwLkDSCTmgnIJjU3av5LTqoWnVQtOqlahD/yApBJzQRkk5ongExqngAyqZmAvKHmBsgmNd90UrXopGrRSdWiT15SMwF5Qs0TQCY1E5AngExqJjVvqJmATEAmNTdqJiCTmgnIBORGzRsnVYtOqhadVC3CH3kByBNqJiBPqJmATGpugExqngAyqZmA3Ki5ATKpmYA8oeY3nVQtOqladFK16JNlam6APKHmRs0Tap4AMqm5UTMBuQEyqblRMwF5AsiNmjdOqhadVC06qVqEP7IIyKTmBsgTam6ATGo2AZnUTEBu1ExAbtRMQCY1N0Bu1Gw6qVp0UrXopGrRJy8B2aTmCSCTmhsgb6i5UTMBmYDcqJmATGomIJOaJ4BMat44qVp0UrXopGoR/sgXAblRcwNkUjMBeULNBOQ3qZmA3Kh5AsiNmm86qVp0UrXopGoR/sgLQCY1N0CeUDMBmdRMQCY1E5An1ExAbtRMQG7UvAHkRs0E5EbNGydVi06qFp1ULfrky4A8oWYCcgNkUnOj5gkgN2omIJOaJ4BMam7U3AC5UbPppGrRSdWik6pF+CMvAHlCzQTkRs0bQCY1m4BMam6AvKFmAnKjZgJyo+aNk6pFJ1WLTqoWfbJMzQTkRs0EZAJyo+YNIJOaGyCTmgnIjZoJyI2aGzUTkCfUbDqpWnRSteikatEnvwzIjZo/CZBJzQRkUjMBuVEzAZmATGreUDMBmdS8cVK16KRq0UnVok9+mZoJyARkk5obNTdqJiA3QCY1N0CeAHKj5gbIN51ULTqpWnRSteiTl9TcqLlR8waQGyA3aiYgN2omIJOaCcik5kbNE0BugExqJiCbTqoWnVQtOqlahD/yApDfpOYGyKTmBsgbap4AcqNmAjKpmYDcqPlNJ1WLTqoWnVQt+mSZmk1AboA8AeQJNf8mNd8EZFLzxknVopOqRSdViz75MiBPqHlDzQTkCTUTkDfUTGomIBOQN9RMQG7UbDqpWnRSteikatEn/zNqJiA3am6ATGo2qZmATGomIJOaCcgEZFLzxknVopOqRSdViz75ywB5Qs0NkCeA3KiZ1ExAJiCTmgnIpOYJNZtOqhadVC06qVr0yZep+SY1E5BJzRNA3lDzBJBJzQTkRs2f5KRq0UnVopOqRZ8sA/KbgExqJiA3aiY1N0AmNROQSc2NmgnIpOYGyKRmAjKp+aaTqkUnVYtOqhbhj1QtOaladFK16KRq0UnVopOqRSdVi06qFp1ULTqpWnRSteikatFJ1aKTqkUnVYtOqhb9A+DUYh9ZsPYfAAAAAElFTkSuQmCC"
+    },
+    {
+      "id": "040",
+      "lokacija": "Maksima Gorkog 9",
+      "tip": "Gradski",
+      "cena": 120,
+      "status": "Nedostupan",
+      "latitude": "44.8000869",
+      "longitude": "20.4763142",
+      "qrCode": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJQAAACUCAYAAAB1PADUAAAAAklEQVR4AewaftIAAAS1SURBVO3BQY4bSRAEwfAC//9l3znmqYBGJ0fSIszwR6qWnFQtOqladFK16KRq0UnVopOqRSdVi06qFp1ULTqpWnRSteikatFJ1aKTqkUnVYs+eQnIb1IzAblRMwHZpOYGyKTmCSC/Sc0bJ1WLTqoWnVQt+mSZmk1AnlDzhJoJyBtAJjUTkEnNE2o2Adl0UrXopGrRSdWiT74MyBNqNgGZ1Lyh5kbNBGRSMwGZ1DwB5Ak133RSteikatFJ1aJP/nFqJiCTmgnIjZoJyATkDSD/ZydVi06qFp1ULfrkHwdkE5BJzQRkUjMBeULN/8lJ1aKTqkUnVYs++TI136Tmm4BMam7UTEAmNROQSc0Tav4mJ1WLTqoWnVQt+mQZkN8EZFIzAZnUTEAmNROQGyCTmm8C8jc7qVp0UrXopGrRJy+p+ZPU/EuAPKHmX3JSteikatFJ1aJPXgIyqbkB8k1q3gDyhJoJyI2aGyCTmhsgk5oJyBNq3jipWnRSteikatEnL6n5JjU3QCYgT6i5ATIBmdTcqJmATGq+Sc1vOqladFK16KRqEf7IC0AmNROQSc0NkBs1N0DeUDMBuVFzA2RSMwGZ1NwAeUPNN51ULTqpWnRSteiTZUAmNW+omYC8oWYTkG8C8oaa33RSteikatFJ1aJPlqm5ATKpuQEyqbkBcgNkUjMBeUPNBGQCMqmZgNyouQFyA+RGzRsnVYtOqhadVC365JepmYBMam6ATGomNROQGyCTmhsgk5on1GwC8oSaCcimk6pFJ1WLTqoWfbIMyI2aGyA3aiYgN2pugNwAeQLIDZBNam6ATGq+6aRq0UnVopOqRfgjXwTkRs0TQG7UTEBu1ExAbtQ8AeQJNROQSc0E5Ak133RSteikatFJ1aJP/nJA3lBzA2RScwNkUnOj5gbIBGRSMwGZ1DwBZFKz6aRq0UnVopOqRZ+8BOQNIDdqngDyhJpNQCY1E5AbNU8AuVEzqfmmk6pFJ1WLTqoW4Y+8AORGzQTkDTUTkEnNDZBvUjMBuVEzAXlCzQ2QJ9S8cVK16KRq0UnVok/+MDUTkEnNjZoJyKTmRs0EZFIzAdkEZFIzAZnU/M1OqhadVC06qVqEP/ICkCfUPAFkUvMEkEnNBORGzQRkUjMBmdRMQH6TmgnIpGbTSdWik6pFJ1WLPnlJzTepuQHyN1EzAZnUTEAmNU8AmdT8SSdVi06qFp1ULfrkJSC/Sc0bQCY1E5A3gExqJiBPAJnU3AC5UfNNJ1WLTqoWnVQt+mSZmk1AnlDzBJA3gHyTmjfUTEAmNZtOqhadVC06qVr0yZcBeULNJiDfpGYTkN8EZFLzxknVopOqRSdViz75n1PzBpAbIJOaJ9Q8AWRScwNkUjMB2XRSteikatFJ1aJP/nFqJiCTmgnIjZon1ExA3gAyqZnUTEBu1ExAvumkatFJ1aKTqkWffJmaPwnIjZoJyI2aGzW/Sc0NkEnNBGTTSdWik6pFJ1WLPlkG5DcBuVEzAXkDyKTmDSBPALlRM6m5UbPppGrRSdWik6pF+CNVS06qFp1ULTqpWnRSteikatFJ1aKTqkUnVYtOqhadVC06qVp0UrXopGrRSdWik6pF/wFQhBdMHWTT8gAAAABJRU5ErkJggg=="
+    },
+    {
+      "id": "351",
+      "lokacija": "Cara Dusana 111",
+      "tip": "Elektricni",
+      "cena": 180,
+      "status": "Popravka",
+      "latitude": "44.8521609",
+      "longitude": "20.3939462",
+      "qrCode": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJQAAACUCAYAAAB1PADUAAAAAklEQVR4AewaftIAAAUISURBVO3BQY4jRxAEwfAC//9l1xzzVECjk6PVKszwR6qWnFQtOqladFK16KRq0UnVopOqRSdVi06qFp1ULTqpWnRSteikatFJ1aKTqkUnVYs+eQnIb1LzBJBJzRtAvknNBOQ3qXnjpGrRSdWik6pFnyxTswnIE0AmNROQSc0Tam6ATGpugDyhZhOQTSdVi06qFp1ULfrky4A8oeYJIDdAJjVPAJnUTEAmNROQbwLyhJpvOqladFK16KRq0Sd/GTU3QG7UTGpu1ExAnlDzNzmpWnRSteikatEn/zNqboA8oWZSMwG5ATKp+S87qVp0UrXopGrRJ1+m5jcB+U1AnlAzAXlDzZ/kpGrRSdWik6pFnywD8m9SMwGZ1ExAJjUTkEnNBGRSMwHZBORPdlK16KRq0UnVok9eUvMnU/MEkEnNBGSTmhs1/yUnVYtOqhadVC3CH3kByKRmArJJzQ2QSc0NkEnNBGRSMwF5Q80NkE1qvumkatFJ1aKTqkWfLANyo+YGyKRmAvIGkCfUvKFmAjIBmdTcqJmATGomIBOQGzVvnFQtOqladFK16JNfBmRSM6mZgExqJiC/CcikZgIyAZnUPKFmAjKpmYBMan7TSdWik6pFJ1WLPlmmZgIyqZmA3Kh5Qs2NmgnIDZBJzY2aCcgNkEnNjZoJyBNAbtS8cVK16KRq0UnVIvyRRUBu1DwB5EbNBGRSswnIpGYCcqNmAnKjZgIyqbkBcqNm00nVopOqRSdVi/BHXgAyqZmA3Kh5AsikZgLyhJoJyI2aJ4A8oWYCMqmZgExqJiBPqHnjpGrRSdWik6pF+COLgExqboBMaiYgT6iZgExqJiC/Sc0E5EbNE0Bu1HzTSdWik6pFJ1WLPvmXqblR801qJiCTmgnIjZoJyARkUvMGkBs1E5AbNW+cVC06qVp0UrXok5eA3ACZ1DwBZFJzA+QJIJOaCciNmgnIpOYJIJOaGzU3QG7UbDqpWnRSteikatEny9TcAJnUTEAmNTdAJjWb1NwAmdTcAHkCyKRmAnKjZgIyAZnUvHFSteikatFJ1aJP/jBqJiA3am6ATGreADKpmYDcqJmA3Ki5UTMBeULNppOqRSdVi06qFuGPvABkUvMEkEnNE0AmNZuATGomIJOaCcik5gbIjZobIJOaGyCTmjdOqhadVC06qVr0yZcBeQPIpGZSMwF5Q82kZgJyA2RScwPkCSA3am6AfNNJ1aKTqkUnVYs+eUnNjZo31NwAuVEzAbkBcqNmAjKpmYBMam7UPAHkBsikZgKy6aRq0UnVopOqRfgjLwD5TWqeADKpuQHyhJongNyomYBMaiYgN2p+00nVopOqRSdViz5ZpmYTkBsgTwB5Qs2/Sc03AZnUvHFSteikatFJ1aJPvgzIE2reUDMBuVFzA+QNNZOaCcgE5A01E5AbNZtOqhadVC06qVr0yf+Mmhsgk5obIJOaTWomIJOaCcikZgIyAZnUvHFSteikatFJ1aJP/nJqJiBPAHkCyI2aSc0EZAIyqZmATGqeULPppGrRSdWik6pFn3yZmm9SMwF5Q80NkBs1TwCZ1ExAbtT8SU6qFp1ULTqpWvTJMiC/CcikZgJyo2YCMqm5UTMBmdTcqJmATGpugExqJiCTmm86qVp0UrXopGoR/kjVkpOqRSdVi06qFp1ULTqpWnRSteikatFJ1aKTqkUnVYtOqhadVC06qVp0UrXopGrRP0INbSwDg8kXAAAAAElFTkSuQmCC"
+    },
+    {
+      "id": "139",
+      "lokacija": "Kraljice Marije 3",
+      "tip": "Gradski",
+      "cena": 150,
+      "status": "Iznajmljen",
+      "latitude": "44.7448393",
+      "longitude": "20.5850002",
+      "qrCode": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJQAAACUCAYAAAB1PADUAAAAAklEQVR4AewaftIAAAToSURBVO3BQY4kRxIEQdNA/f/Lun10XgJIpFfPkGsi+CNVS06qFp1ULTqpWnRSteikatFJ1aKTqkUnVYtOqhadVC06qVp0UrXopGrRSdWik6pFn7wE5DepeQPIpOYJIN+kZgLym9S8cVK16KRq0UnVok+WqdkE5A0gk5oJyKTmRs0NkEnNDZAn1GwCsumkatFJ1aKTqkWffBmQJ9Q8AeQJIE8AmdRMQCY1E5BvAvKEmm86qVp0UrXopGrRJ/8xam6ATGpu1NyomYA8oea/5KRq0UnVopOqRZ/UPwB5Qs2kZgJyA2RS8292UrXopGrRSdWiT75MzW8CMqm5AfIGkCfUTEDeUPM3OaladFK16KRq0SfLgPxJaiYgk5oJyKRmAjKpmYBMaiYgm4D8zU6qFp1ULTqpWvTJS2r+TYBMaiYgk5oJyCY1N2r+TU6qFp1ULTqpWoQ/8gKQSc0EZJOa3wRkUjMBeUPNDZBNar7ppGrRSdWik6pFnywDsknNDZBJzSY1b6iZgExAJjU3aiYgk5oJyATkRs0bJ1WLTqoWnVQt+uTL1ExAngDyNwEyqZmATEAmNTdAJjUTkBsgk5rfdFK16KRq0UnVok9eUnMDZFIzAZnUbAJyo+YGyKTmRs0E5AbIpGYCMqmZgDwB5EbNGydVi06qFp1ULfrklwF5AsikZgJyo+YGyKRmUjMBmdRMQN4AMqmZgExqboDcqNl0UrXopGrRSdUi/JFFQDapmYC8oeYGyI2aJ4A8oWYCMqmZgExqJiBPqHnjpGrRSdWik6pF+CMvAJnUTEAmNU8AmdTcAPmbqZmAPKHmBsiNmm86qVp0UrXopGoR/sgXAXlDzQTkRs0EZFIzAblRMwG5UTMBuVHzBpAbNROQGzVvnFQtOqladFK16JNlQCY1TwCZgExqvknNBORGzQRkUvMEkEnNjZobIDdqNp1ULTqpWnRStQh/5AUgN2pugNyouQHyhJpNQCY1N0DeUDMBuVEzAblR88ZJ1aKTqkUnVYs+WaZmAjKpmdTcAHlCzQRkE5BJzQTkRs0E5EbNjZoJyBNqNp1ULTqpWnRSteiTXwbkCTU3QCYgTwCZ1ExAJjUTkEnNBORGzQRkAjKpeUPNBGRS88ZJ1aKTqkUnVYs++cPU3AC5UTMBeULNjZoJyA2QSc0NkCeA3Ki5AfJNJ1WLTqoWnVQt+uQlNTdq3lBzA2RSMwGZgExqJiA3aiYgk5oJyKTmRs0TQG6ATGomIJtOqhadVC06qVqEP/ICkN+k5gbIb1LzBJAbNROQSc0E5EbNbzqpWnRSteikatEny9RsAnIDZFJzA2RSMwGZ1PxJar4JyKTmjZOqRSdVi06qFn3yZUCeUPMnqZmAvKFmUjMBmYC8oWYCcqNm00nVopOqRSdViz75P6NmAnKj5gbIpGaTmgnIpGYCMqmZgExAJjVvnFQtOqladFK16JP/GCBPqLkB8gSQGzWTmgnIBGRSMwGZ1DyhZtNJ1aKTqkUnVYs++TI136TmDSCTmjfUPAFkUjMBuVHzNzmpWnRSteikatEny4D8JiCTmhsgN0CeUDMBmdTcqJmATGpugExqJiCTmm86qVp0UrXopGoR/kjVkpOqRSdVi06qFp1ULTqpWnRSteikatFJ1aKTqkUnVYtOqhadVC06qVp0UrXopGrR/wAppkZEGWvCfAAAAABJRU5ErkJggg=="
+    },
+    {
+      "id": "015",
+      "lokacija": "Majke Jevrosime 3",
+      "tip": "Elektricni",
+      "cena": 150,
+      "status": "Dostupan",
+      "latitude": "44.7631121",
+      "longitude": "20.5531284",
+      "qrCode": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJQAAACUCAYAAAB1PADUAAAAAklEQVR4AewaftIAAATXSURBVO3BQY4cSRIEQdNA/f/Lun30UwCJ9GpyuCaCP1K15KRq0UnVopOqRSdVi06qFp1ULTqpWnRSteikatFJ1aKTqkUnVYtOqhadVC06qVr0yUtAfpOaPwnIN6mZgPwmNW+cVC06qVp0UrXok2VqNgF5AsgTap5QcwNkUnMD5Ak1m4BsOqladFK16KRq0SdfBuQJNU8AmdTcAHkCyKRmAjKpmYB8E5An1HzTSdWik6pFJ1WLPvnHAHkCyKRmUnOjZgLyhJp/yUnVopOqRSdViz75x6mZgNwAeULNpGYCcgNkUvNfdlK16KRq0UnVok++TM2fBGRScwPkCSBPqJmAvKHmb3JSteikatFJ1aJPlgH5k9RMQG6ATGomIJOaCcikZgKyCcjf7KRq0UnVopOqRZ+8pOa/BMgNkEnNBGSTmhs1/yUnVYtOqhadVC3CH3kByKRmArJJzW8CMqmZgLyh5gbIJjXfdFK16KRq0UnVIvyRRUAmNU8AmdTcALlRMwG5UfMEkBs1E5AbNROQSc0EZFIzAXlCzRsnVYtOqhadVC3CH/kiIJOaJ4BMap4AcqPmCSCTmgnIjZobIJOaGyA3an7TSdWik6pFJ1WLPnkJyKTmCSCTmknNBGRSMwHZBGRSc6NmAnIDZFLzTUBu1LxxUrXopGrRSdWiT75MzY2aCcg3qXlCzQRkUjMBeQPIpGYCMqm5AXKjZtNJ1aKTqkUnVYvwRxYBuVFzA2RSMwG5UTMBmdRMQJ5Q8wSQJ9RMQCY1E5BJzQTkCTVvnFQtOqladFK1CH/kBSCb1ExAJjU3QCY1E5A/Sc0EZFLzBpAbNd90UrXopGrRSdUi/JFFQN5QcwNkUnMD5A01E5AbNROQGzVvALlRMwG5UfPGSdWik6pFJ1WL8EdeAHKjZgLyN1MzAblRMwGZ1DwBZFLzBpAbNZtOqhadVC06qVqEP/ICkBs13wRkUvObgExqboC8oWYCcqNmAnKj5o2TqkUnVYtOqhZ9skzNDZBvAnKj5g0gk5oJyI2aCciNmhs1E5An1Gw6qVp0UrXopGrRJ3+YmieATGomIJuATGomIJOaCciNmgnIBGRS84aaCcik5o2TqkUnVYtOqhZ98mVAJjUTkCfUPKHmBsikZlIzAbkBMqm5AfIEkBs1N0C+6aRq0UnVopOqRZ+8pOZGzY2aN4BMaiYgk5obIDdqJiCTmgnIpOZGzRNAboBMaiYgm06qFp1ULTqpWoQ/8gKQ36TmBsik5gkgT6h5AsiNmgnIpGYCcqPmN51ULTqpWnRSteiTZWo2AbkB8gaQGzV/kppvAjKpeeOkatFJ1aKTqkWffBmQJ9R8E5BJzQ2QN9RMaiYgE5A31ExAbtRsOqladFK16KRq0Sf/Z9RMQCY1k5obIJOaTWomIJOaCcikZgIyAZnUvHFSteikatFJ1aJP/jFqboA8AeQJIDdqJjUTkAnIpGYCMql5Qs2mk6pFJ1WLTqoWffJlar5JzQTkDSBvqHkCyKRmAnKj5m9yUrXopGrRSdWiT5YB+U1ANqmZgNyomYBMam7UTEAmNTdAJjUTkEnNN51ULTqpWnRStQh/pGrJSdWik6pFJ1WLTqoWnVQtOqladFK16KRq0UnVopOqRSdVi06qFp1ULTqpWnRSteh/zvBDLGMePRAAAAAASUVORK5CYII="
+    },
+    {
+      "id": "016",
+      "lokacija": "Takovska 51",
+      "tip": "Elektricni",
+      "cena": 130,
+      "status": "Dostupan",
+      "latitude": "44.81296",
+      "longitude": "20.47156",
+      "qrCode": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJQAAACUCAYAAAB1PADUAAAAAklEQVR4AewaftIAAATnSURBVO3BQY4bSRAEwfAC//9l3znmqYBGJ0daIczwR6qWnFQtOqladFK16KRq0UnVopOqRSdVi06qFp1ULTqpWnRSteikatFJ1aKTqkUnVYs+eQnIb1JzA2RScwNkUnMD5JvUTEB+k5o3TqoWnVQtOqla9MkyNZuAvAFkk5obIJOaGyBPqNkEZNNJ1aKTqkUnVYs++TIgT6h5AsiNmgnIE0AmNROQSc0E5JuAPKHmm06qFp1ULTqpWvTJP0bNBORGzY2aGzUTkCfU/EtOqhadVC06qVr0yT8GyBNA3lAzqZmA3ACZ1PyfnVQtOqladFK16JMvU/MnqbkB8gaQJ9RMQN5Q8zc5qVp0UrXopGrRJ8uA/ElqJiCTmhs1E5BJzQRkUjMB2QTkb3ZSteikatFJ1aJPXlLzN1Nzo2YCMqmZgGxSc6Pm/+SkatFJ1aKTqkX4Iy8AmdRMQDapuQFyo2YCMqmZgExqJiBvqLkBsknNN51ULTqpWnRStQh/5B8G5EbNG0Bu1ExAbtRMQCY1E5BJzQTkCTVvnFQtOqladFK16JNfBuQNNROQSc2NmjeATGomIBOQSc0NkEnNE0AmNb/ppGrRSdWik6pFn/wyNROQGzUTkEnNjZobIJOaCcik5kbNBOQGyKTmm4DcqHnjpGrRSdWik6pF+CMvAJnUPAFkk5oJyKTmDSCTmgnIjZoJyI2aCcik5gbIjZpNJ1WLTqoWnVQt+uTLgExqnlBzA2QC8gaQGzU3aiYgE5AbNROQSc0EZFLzBJBJzRsnVYtOqhadVC3CH1kE5Ak1N0Bu1ExAJjU3QH6TmgnIpOYNIDdqvumkatFJ1aKTqkX4I18E5A01TwC5UXMDZFIzAblRMwG5UTMBuVEzAblRMwG5UfPGSdWik6pFJ1WLPlkG5A01E5BJzQRkUjMBeULNBORGzQRkUvOGmhs1N0Bu1Gw6qVp0UrXopGoR/sgLQJ5QMwG5UbMJyKTmDSCTmhsgb6iZgNyomYDcqHnjpGrRSdWik6pFnyxTcwPkRs0E5G8CZFIzAblRMwG5UXOjZgLyhJpNJ1WLTqoWnVQt+uTLgLyhZgJyo2YC8gaQSc0EZFIzAblRMwGZgExq3lAzAZnUvHFSteikatFJ1aJP/nJAJjU3QCY1b6iZgNwAmdTcAHkCyI2aGyDfdFK16KRq0UnVok9eUnOj5g01N0BugNyomYDcqJmATGomIJOaGzVPALkBMqmZgGw6qVp0UrXopGoR/sgLQH6Tmhsgk5obIG+oeQLIjZoJyKRmAnKj5jedVC06qVp0UrXok2VqNgG5AXID5EbNBGRS8yep+SYgk5o3TqoWnVQtOqla9MmXAXlCzRtq3lAzAXlDzaRmAjIBeUPNBORGzaaTqkUnVYtOqhZ98o8BMqm5AXKj5gbIpGaTmgnIpGYCMqmZgExAJjVvnFQtOqladFK16JN/jJobIG8AuQFyo2ZSMwGZgExqJiCTmifUbDqpWnRSteikatEnX6bmm9RMQCY1k5oJyKTmDTVPAJnUTEBu1PxNTqoWnVQtOqla9MkyIL8JyKRmAvJNaiYgk5obNROQSc0NkEnNBGRS800nVYtOqhadVC3CH6laclK16KRq0UnVopOqRSdVi06qFp1ULTqpWnRSteikatFJ1aKTqkUnVYtOqhadVC36D64HViVTciB/AAAAAElFTkSuQmCC"
+    },
+    {
+      "id": "017",
+      "lokacija": "Kataniceva 9",
+      "tip": "Gradski",
+      "cena": 150,
+      "status": "Dostupan",
+      "latitude": "44.7994471",
+      "longitude": "20.4708153",
+      "qrCode": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJQAAACUCAYAAAB1PADUAAAAAklEQVR4AewaftIAAATISURBVO3BQY4bSRAEwfBC///LvjrmqYAGk7MjIczwj1QtOaladFK16KRq0UnVopOqRSdVi06qFp1ULTqpWnRSteikatFJ1aKTqkUnVYtOqhY9+RCQn6RmAnKj5g0gb6i5ATKpeQPIT1LziZOqRSdVi06qFj1ZpmYTkE1AvgnIpGYCMql5Q80mIJtOqhadVC06qVr05MuAvKHmE2reUDMBuVFzo2YCMqmZgExq3gDyhppvOqladFK16KRq0ZO/nJoJyKRmUjMBmdRMQCYgnwDyLzupWnRSteikatGTvxyQSc0NkEnNBGRSMwGZ1ExA3lDzLzmpWnRSteikatGTL1PzTWreUDMBuQEyqblRMwGZ1ExAJjVvqPlNTqoWnVQtOqla9GQZkJ8EZFIzAZnU3KiZgNwAmdR8E5Df7KRq0UnVopOqRU8+pOb/pGYCMqmZgExqfhKQN9T8TU6qFp1ULTqpWvTkQ0AmNTdAvknNBGRSMwH5hJoJyI2aGyCTmhsgk5oJyBtqPnFSteikatFJ1aInH1IzAZnUTGomIJOaN4BMQCY1E5BJzQ2QCcik5kbNBGRS801qftJJ1aKTqkUnVYueLFMzAZnUTGpugHwTkEnNJ9RMQCY1E5A3gNwAuVHzTSdVi06qFp1ULXryZWomIDdqJjU3QD6h5hNAvgnIJ9T8pJOqRSdVi06qFuEf+SIg36RmAnKjZgKySc0E5EbNBORGzQ2QSc0E5EbNJ06qFp1ULTqpWvTkQ0AmNW+omYBMajYBuVFzA2RS84aaTUDeUDMB2XRSteikatFJ1aIny4BMaiYgE5BJzQRkUjMB+SYgbwC5AXKjZgJyo+YGyKTmm06qFp1ULTqpWvRkmZobNROQGzWfUDMBmdRMQG7U3KiZgLwBZFJzA+QTajadVC06qVp0UrXoyZcBeQPIG2reUDMBmdTcAJnU3Ki5AfIGkEnNG0AmNZtOqhadVC06qVr0ZBmQSc0NkEnNG0AmNW+o2QRkUjMBuVHzBpAbNZOabzqpWnRSteikatGTXwbIJiDfBGRSMwG5UTMBeUPNDZA31HzipGrRSdWik6pFT345NROQSc0EZFIzAZnUTEAmNROQTUAmNROQSc1vdlK16KRq0UnVoidfBuRGzQ2QN9RMQCY1m9RMQCY1E5AbIDdA3lAzAZnUbDqpWnRSteikatGTD6n5JjU3QD4BZJOaCcikZgIyqXkDyKTm/3RSteikatFJ1aInHwLyk9S8oWYC8k1AJjUTkDeATGpugNyo+aaTqkUnVYtOqhY9WaZmE5A31LyhZgLyBpBvUvMJNROQSc2mk6pFJ1WLTqoWPfkyIG+o+SY1E5BPqNkE5CcBmdR84qRq0UnVopOqRU/+cUDeUDMBuQEyqXlDzRtAJjU3QCY1E5BNJ1WLTqoWnVQtevKXU/OGmgnIJ9RMQD4BZFIzqZmA3KiZgHzTSdWik6pFJ1WLnnyZmp8E5AbIpOZGzRtqfpKaGyCTmgnIppOqRSdVi06qFj1ZBuQnAblRMwGZgExqboBMaj4B5A0gN2omNTdqNp1ULTqpWnRStQj/SNWSk6pFJ1WLTqoWnVQtOqladFK16KRq0UnVopOqRSdVi06qFp1ULTqpWnRSteikatF/I40mUnFcsREAAAAASUVORK5CYII="
+    },
+    {
+      "id": "018",
+      "lokacija": "Bulevar kralja Aleksandra 60",
+      "tip": "Gradski",
+      "cena": 150,
+      "status": "Dostupan",
+      "latitude": "44.80420",
+      "longitude": "20.47830",
+      "qrCode": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJQAAACUCAYAAAB1PADUAAAAAklEQVR4AewaftIAAAS+SURBVO3BQY4bSRAEwfAC//9l3z3mqYBGJ2ckIczwf6laclK16KRq0UnVopOqRSdVi06qFp1ULTqpWnRSteikatFJ1aKTqkUnVYtOqhadVC365CUgP0nNBGRSMwGZ1NwAeULNDZBJzRNAfpKaN06qFp1ULTqpWvTJMjWbgDwBZFLzk4BMaiYgk5on1GwCsumkatFJ1aKTqkWffBmQJ9RsAnKj5gk1N2omIJOaCcik5gkgT6j5ppOqRSdVi06qFn3yl1MzAblRMwGZ1ExAJiBvAPmXnVQtOqladFK16JO/HJBJzQRkAjKpmYBMaiYgk5oJyBNq/iUnVYtOqhadVC365MvUfJOaGzUTkAnIDZBJzY2aCcikZgIyqXlCzZ/kpGrRSdWik6pFnywD8pOATGomIJOaCcikZgJyA2RS801A/mQnVYtOqhadVC365CU1v0nNBOQJNT8JyBNq/iYnVYtOqhadVC365CUgk5obID9JzQRkk5oJyI2aGyCTmhsgk5oJyBNq3jipWnRSteikatEnL6l5Q80EZFJzA2RS84aaCcgEZFJzo2YCMqn5JjU/6aRq0UnVopOqRZ+8BGRS8wSQSc0E5Akgv0nNBGRSMwF5AsgNkBs133RSteikatFJ1aJPfpiaCciNmk1ANgH5JiBvqPlJJ1WLTqoWnVQt+uQlNROQSc0EZFJzA+Sb1ExA3lAzAZmATGomIDdqboDcALlR88ZJ1aKTqkUnVYs+eQnIN6m5ATKpmYBMaiYgk5obIJOaJ9RsAvKEmgnIppOqRSdVi06qFn2yTM0EZFIzAXlDzQTkCTU3QJ4AcgPkCTU3am6ATGq+6aRq0UnVopOqRZ/8MjUTkEnNBGQCMqmZgNwAeULNjZoJyBNqJiCTmgnIG2o2nVQtOqladFK1CP+XF4BMam6ATGomIG+o+SYgk5o3gNyomYBMap4AMqnZdFK16KRq0UnVok+WAblR84SaGyBPALlR8waQSc0E5EbNE0Bu1ExqvumkatFJ1aKTqkWf/DIgk5oJyKTmBsgbQJ4AMqmZgNyomYA8oeYGyBNq3jipWnRSteikatEnv0zNjZoJyI2aGyCTmgnIpGYCsgnIpGYCMqn5k51ULTqpWnRSteiTL1MzAdmk5gbIN6mZgExqJiA3QG6APKFmAjKp2XRSteikatFJ1aJPXlLzhJpNQCY1N2q+Sc0EZFIzAZnUPAFkUvObTqoWnVQtOqla9MlLQH6Smk1ANgGZ1ExAngAyqbkBcqPmm06qFp1ULTqpWvTJMjWbgLyhZgIyqZmAPAHkm9S8oWYCMqnZdFK16KRq0UnVok++DMgTar5JzQTkDTWbgPwkIJOaN06qFp1ULTqpWvTJPw7IE2omIDdAJjVPqHkCyKTmBsikZgKy6aRq0UnVopOqRZ/85dTcqLkBMgF5Qs0E5A0gk5pJzQTkRs0E5JtOqhadVC06qVr0yZep+ZOpmYBMap5Q85PU3ACZ1ExANp1ULTqpWnRSteiTZUB+EpBJzTcBmdS8AeQJIDdqJjU3ajadVC06qVp0UrUI/5eqJSdVi06qFp1ULTqpWnRSteikatFJ1aKTqkUnVYtOqhadVC06qVp0UrXopGrRSdWi/wABNBRkdLQFewAAAABJRU5ErkJggg=="
+    }
+  ],
+  "parking": [
+    {
+      "id": "p001",
+      "lokacija": "Kataniceva 12",
+      "latitude": "44.7995932",
+      "longitude": "20.4703473",
+      "kapacitet": 9
+    },
+    {
+      "id": "p005",
+      "lokacija": "Takovska 51",
+      "latitude": "44.81296",
+      "longitude": "20.47156",
+      "kapacitet": 9
+    },
+    {
+      "id": "p006",
+      "lokacija": "Kneginje Ljubice 7",
+      "latitude": "44.82330",
+      "longitude": "20.46500",
+      "kapacitet": 10
+    },
+    {
+      "id": "p008",
+      "lokacija": "Bulevar kralja Aleksandra 60",
+      "latitude": "44.80420",
+      "longitude": "20.47830",
+      "kapacitet": 9
+    },
+    {
+      "id": "p007",
+      "lokacija": "Krunska 6",
+      "kapacitet": 10,
+      "latitude": "44.7341300",
+      "longitude": "20.5727324"
+    }
+  ],
+  "iznajmljivanja": [
+    {
+      "id": "r001",
+      "korisnik": "marija_p",
+      "bicikl": "037",
+      "pocetak": "12.01.2026 14:35",
+      "kraj": "12.01.2026 15:20",
+      "cena": 138,
+      "slika": ""
+    },
+    {
+      "id": "r002",
+      "korisnik": "nikolaaj",
+      "bicikl": "111",
+      "pocetak": "11.01.2026 09:10",
+      "kraj": "11.01.2026 09:55",
+      "cena": 90,
+      "slika": ""
+    },
+    {
+      "id": "r003",
+      "korisnik": "ana02",
+      "bicikl": "005",
+      "pocetak": "10.01.2026 18:40",
+      "kraj": "10.01.2026 19:25",
+      "cena": 112,
+      "slika": ""
+    },
+    {
+      "id": "r004",
+      "korisnik": "marko15",
+      "bicikl": "040",
+      "pocetak": "09.01.2026 12:05",
+      "kraj": "09.01.2026 13:10",
+      "cena": 130,
+      "slika": ""
+    },
+    {
+      "id": "r005",
+      "korisnik": "jeca123",
+      "bicikl": "351",
+      "pocetak": "08.01.2026 16:15",
+      "kraj": "08.01.2026 17:00",
+      "cena": 90,
+      "slika": ""
+    },
+    {
+      "id": "r006",
+      "korisnik": "peraa03",
+      "bicikl": "139",
+      "pocetak": "07.01.2026 10:20",
+      "kraj": "07.01.2026 11:05",
+      "cena": 112
+    },
+    {
+      "id": "r007",
+      "korisnik": "marija_p",
+      "bicikl": "007",
+      "pocetak": "30.01.2026 14:35",
+      "kraj": "30.01.2026 15:20",
+      "cena": 148,
+      "slika": ""
+    },
+    {
+      "id": "r008",
+      "korisnik": "marija_p",
+      "bicikl": "008",
+      "pocetak": "03.02.2026 14:35",
+      "kraj": "03.02.2026 15:20",
+      "cena": 158,
+      "slika": ""
+    },
+    {
+      "id": "r009",
+      "korisnik": "marija_p",
+      "bicikl": "037",
+      "pocetak": "17.02.2026 23:29",
+      "kraj": "18.02.2026 19:55",
+      "cena": "325",
+      "slika": "/images/1771440893959-997571131.jpg"
+    },
+    {
+      "id": "r010",
+      "korisnik": "marijabj",
+      "bicikl": "007",
+      "pocetak": "18.02.2026 14:58",
+      "kraj": "18.02.2026 15:01",
+      "cena": "5",
+      "slika": "/images/1771423308569-54665385.jpg"
+    },
+    {
+      "id": "r011",
+      "korisnik": "marijabj",
+      "bicikl": "016",
+      "pocetak": "18.02.2026 15:06",
+      "kraj": "18.02.2026 15:08",
+      "cena": "4",
+      "slika": "/images/1771423700253-492140032.jpg"
+    },
+    {
+      "id": "r012",
+      "korisnik": "igor123",
+      "bicikl": "007",
+      "pocetak": "18.02.2026 15:16",
+      "kraj": "18.02.2026 15:21",
+      "cena": "9",
+      "slika": "/images/1771424485163-544976090.jpg"
+    },
+    {
+      "id": "r013",
+      "korisnik": "marija_p",
+      "bicikl": "037",
+      "pocetak": "18.02.2026 15:27",
+      "kraj": "18.02.2026 15:31",
+      "cena": "9",
+      "slika": "/images/1771425076417-233266196.jpg"
+    },
+    {
+      "id": "r014",
+      "korisnik": "marija_p",
+      "bicikl": "016",
+      "pocetak": "18.02.2026 15:33",
+      "kraj": "18.02.2026 15:36",
+      "cena": "7",
+      "slika": "/images/1771425415260-146378041.jpg"
+    },
+    {
+      "id": "r015",
+      "korisnik": "marija_p",
+      "bicikl": "003",
+      "pocetak": "18.02.2026 18:00",
+      "kraj": "18.02.2026 19:56",
+      "cena": "330",
+      "slika": "/images/1771441004587-284685708.jpg"
+    },
+    {
+      "id": "r016",
+      "korisnik": "marija_p",
+      "bicikl": "037",
+      "pocetak": "18.02.2026 21:07",
+      "kraj": "18.02.2026 21:16",
+      "cena": "24",
+      "slika": "/images/1771445816920-311272786.jpg"
+    },
+    {
+      "id": "r017",
+      "korisnik": "marija_p",
+      "bicikl": "018",
+      "pocetak": "20.02.2026 13:12",
+      "kraj": "20.02.2026 13:17",
+      "cena": "16",
+      "slika": "/images/1771589863234-835241954.jpg"
+    },
+    {
+      "id": "r018",
+      "korisnik": "marijabj",
+      "bicikl": "016",
+      "pocetak": "20.02.2026 13:14",
+      "kraj": "20.02.2026 13:16",
+      "cena": "3",
+      "slika": "/images/1771589763903-189853769.jpg"
+    },
+    {
+      "id": "r019",
+      "korisnik": "marija_p",
+      "bicikl": "018",
+      "pocetak": "20.02.2026 18:47",
+      "kraj": "20.02.2026 20:51",
+      "cena": "307",
+      "slika": "/images/1771617063647-218543205.jpg"
+    },
+    {
+      "id": "r020",
+      "korisnik": "marija_p",
+      "bicikl": "002",
+      "pocetak": "20.02.2026 20:51",
+      "kraj": null,
+      "cena": 0,
+      "slika": ""
+    }
+  ],
+  "problemi": [
+    {
+      "id": "p001",
+      "bicikl": "007",
+      "korisnik": "tijanaa02",
+      "status": "Reseno",
+      "opis": "Osteceno sediste",
+      "slike": [
+        "/images/problem1.jpg",
+        "/images/problem2.jpg",
+        "/images/problem3.jpg"
+      ]
+    },
+    {
+      "id": "p003",
+      "bicikl": "371",
+      "korisnik": "djole09",
+      "status": "Novi",
+      "opis": "Problem sa lancem",
+      "slike": [
+        "/images/problem1.jpg",
+        "/images/problem2.jpg",
+        "/images/problem3.jpg"
+      ]
+    },
+    {
+      "id": "p005",
+      "bicikl": "116",
+      "korisnik": "mica25",
+      "status": "U obradi",
+      "opis": "Ne radi svetlo",
+      "slike": [
+        "/images/problem1.jpg",
+        "/images/problem2.jpg",
+        "/images/problem3.jpg"
+      ]
+    },
+    {
+      "id": "p1771075021478",
+      "bicikl": "007",
+      "korisnik": "tijanaa02",
+      "status": "Novi",
+      "opis": "Probusena guma",
+      "slike": [
+        "/images/1771075021310-350637341.jpg"
+      ]
+    },
+    {
+      "id": "p1771077798034",
+      "bicikl": "008",
+      "korisnik": "tijanaa02",
+      "status": "Novi",
+      "opis": "Spao lanac",
+      "slike": [
+        "/images/1771077797375-32444262.jpg"
+      ]
+    },
+    {
+      "id": "p1771077913149",
+      "bicikl": "009",
+      "korisnik": "marija_p",
+      "status": "Novi",
+      "opis": "Probusena guma",
+      "slike": [
+        "/images/1771077912806-28542082.jpg"
+      ]
+    },
+    {
+      "id": "p1771423937995",
+      "bicikl": "015",
+      "korisnik": "marijabj",
+      "status": "Novi",
+      "opis": "Probusena guma",
+      "slike": [
+        "/images/1771423937832-833986228.jpg"
+      ]
+    },
+    {
+      "id": "p1771424103542",
+      "bicikl": "018",
+      "korisnik": "igor123",
+      "status": "Novi",
+      "opis": "Spao lanac",
+      "slike": [
+        "/images/1771424103270-590168386.jpg"
+      ]
+    },
+    {
+      "id": "p1771424721089",
+      "bicikl": "005",
+      "korisnik": "marija_p",
+      "status": "Novi",
+      "opis": "Probusena guma",
+      "slike": [
+        "/images/1771424720884-113240123.jpg"
+      ]
+    },
+    {
+      "id": "p1771425886369",
+      "bicikl": "002",
+      "korisnik": "marija_p",
+      "status": "Reseno",
+      "opis": "Probusena guma",
+      "slike": [
+        "/images/1771425886101-210844179.jpg"
+      ]
+    }
+  ],
+  "rentals": [
+    {
+      "id": "r001",
+      "bicikl": "017",
+      "pocetak": "16.02.2026 16:02",
+      "kraj": null,
+      "cena": 0
+    }
+  ]
+}

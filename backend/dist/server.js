@@ -1,0 +1,30 @@
+"use strict";
+var __importDefault = (this && this.__importDefault) || function (mod) {
+    return (mod && mod.__esModule) ? mod : { "default": mod };
+};
+Object.defineProperty(exports, "__esModule", { value: true });
+var express_1 = __importDefault(require("express"));
+var cors_1 = __importDefault(require("cors"));
+var admin_route_1 = require("./routes/admin.route");
+var bikes_route_1 = __importDefault(require("./routes/bikes.route"));
+var problems_route_1 = __importDefault(require("./routes/problems.route"));
+var rentals_route_1 = __importDefault(require("./routes/rentals.route"));
+var dashboard_route_1 = __importDefault(require("./routes/dashboard.route"));
+var path_1 = __importDefault(require("path"));
+var user_route_1 = __importDefault(require("./routes/user.route"));
+var app = (0, express_1.default)();
+app.use((0, cors_1.default)());
+app.use(express_1.default.json());
+app.use(express_1.default.urlencoded({ extended: true }));
+app.use("/images", express_1.default.static(path_1.default.join(process.cwd(), "src/public/images")));
+var ruter = express_1.default.Router();
+ruter.use('/admin', admin_route_1.adminRouter);
+ruter.use('/bikes', bikes_route_1.default);
+app.use('/rentals', rentals_route_1.default);
+ruter.use('/problems', problems_route_1.default);
+app.use('/dashboard', dashboard_route_1.default);
+ruter.use('/users', user_route_1.default);
+app.use('/', ruter);
+app.listen(4000, function () {
+    console.log('Express running on port 4000');
+});

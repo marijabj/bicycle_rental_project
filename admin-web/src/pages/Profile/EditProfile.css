@@ -1,0 +1,148 @@
+.editprofile-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.editprofile-card {
+  background: rgba(0, 158, 231, 0.55);
+  backdrop-filter: blur(12px);
+  border-radius: 35px;
+  padding: 35px 45px;
+  color: white;
+  position: relative;
+
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+
+.editprofile-card h2 {
+  text-align: center;
+  font-weight: 600;
+}
+
+.title-line {
+  width: 120px;
+  height: 2px;
+  background: white;
+  margin: 10px auto 30px;
+}
+
+/* X dugme */
+.close-btn {
+  position: absolute;
+  right: 20px;
+  top: 15px;
+  background: none;
+  border: none;
+  font-size: 20px;
+  color: white;
+  cursor: pointer;
+}
+
+/* input redovi */
+.profile-input {
+  display: flex;
+  align-items: center;
+  background: rgba(255,255,255,0.2);
+  border-radius: 12px;
+  padding: 10px 15px;
+  margin-bottom: 15px;
+}
+
+.profile-input {
+  display: flex;
+  align-items: center;
+  background: rgba(255,255,255,0.2);
+  border-radius: 12px;
+  padding: 12px 16px;
+  margin-bottom: 18px;
+  width: 100%;   
+}
+
+.profile-input input {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+  flex: 1;
+  font-size: 16px;
+}
+
+.profile-input input::placeholder {
+  color: rgba(255,255,255,0.7);
+}
+
+.check-icon {
+  color: white;
+  font-size: 18px;
+}
+
+.profile-row input {
+  border: none;
+  border-bottom: 1px solid white;
+  color: white;
+  font-size: 16px;
+  width: 100%;
+  outline: none;
+
+  align-items: center;
+  background: rgba(255,255,255,0.2);
+  border-radius: 12px;
+  padding: 10px 15px;
+  margin-bottom: 15px;
+}
+
+.save-profile-btn {
+  margin-top: 20px;
+  background: white;
+  color: #3498db;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.save-profile-btn:hover {
+  background: #e9f6fc;
+}
+
+.profile-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.profile-buttons button {
+  flex: 1;  
+  max-width: 200px; 
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 16px;
+  text-align: center;
+}
+
+.save-profile-btn {
+  background: white;
+  color: #3498db;
+  border: none;
+}
+
+.cancel-btn {
+  background: white;
+  color: #3498db;
+  border: none;
+}
+

@@ -1,0 +1,44 @@
+.sidebar {
+  width: 220px;
+  height: 100vh;
+  background: rgba(255, 255, 255, 0.65);
+  backdrop-filter: blur(5px);
+  position: fixed;
+  top: 0;
+  left: 0;
+  display: flex;
+  flex-direction: column;
+  padding-top: 20px;
+}
+
+.admin-circle img {
+  width: 110px;
+  height: 110px;
+  object-fit: cover;
+  border: 3px solid #009EE7;
+  margin-bottom: 30%;
+  margin-top: 30%;
+  cursor: pointer;
+}
+
+.admin-circle img.admin-img:hover {
+  opacity: 0.8;
+}
+
+.nav-link {
+  font-weight: 500;
+  padding: 10px 20px;
+  border-radius: 8px;
+}
+
+.nav-link:hover {
+  background-color: rgba(0, 158, 231, 0.1);
+  color: #009EE7 !important;
+}
+
+.active-link {
+  color: #009EE7 !important;
+  pointer-events: none;
+  font-weight: bold;
+}
+

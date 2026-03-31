@@ -1,0 +1,134 @@
+.bicikli-container {
+  padding: 20px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+table,
+table td {
+  background-color: rgba(0, 158, 231, 0.6) !important;
+}
+
+table {
+  background-color: rgba(0, 158, 231, 0.5) !important;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+th, td {
+  text-align: center;
+  vertical-align: middle;
+}
+
+table th {
+  background-color: rgba(0, 158, 231, 1) !important;
+  vertical-align: middle !important;
+  padding: 12px 8px !important;
+  text-align: center !important;
+  vertical-align: middle !important;
+}
+
+.status-dot {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+}
+
+.status-dot.green { background-color: #28a745; }
+.status-dot.red { background-color: #dc3545; }
+.status-dot.orange { background-color: #ffc107; }
+.status-dot.gray { background-color: rgb(161, 159, 159); }
+
+.add-bike-btn {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.btn-custom {
+    background-color: #009EE7 !important; 
+    border-color: #009EE7 !important;
+    color: white !important;
+}
+
+.btn-custom:hover {
+    background-color: #008bcc !important; 
+    border-color: #008bcc !important;
+}
+
+.success-message {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  padding: 12px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  z-index: 9999;
+
+  background: rgb(156, 255, 156);
+  color: green;
+  border: 1px solid #22c55e;
+}
+
+.highlight-row {
+  background-color: rgba(0, 0, 255, 1); 
+  transition: background-color 0.5s ease;
+}
+
+.qr-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.qr-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.qr-title {
+  color: #009EE7
+}
+
+.sort-btn {
+  background-color: #009EE7;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.sort-btn:hover {
+  background-color: #008bcc;
+}
+
+.sort-btn.active {
+  background-color: #007bb5;
+}
+
+.sort-btn + .sort-btn {
+  margin-left: 6px;
+}
+
+.controls-row input.search-input {
+  padding: 8px 12px;
+  font-size: 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  flex: 1;
+  min-width: 180px; 
+}
+
